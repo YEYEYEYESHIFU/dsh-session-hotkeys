@@ -1,7 +1,7 @@
 {
   "name": "dsh-session-hotkeys",
-  "version": "1.9.6",
-  "description": "Session hotkeys for DeepSeek Harness Web: Alt+1-9 positional switching, independent pinned slots, keyboard navigation over the real session list, keyboard-only model switching (ring-guided menu), focus-back, Esc-to-chat and alternate-busy-behavior send chords, archive confirmation — every binding rebindable from the panel.",
+  "version": "1.9.7",
+  "description": "Session hotkeys for DeepSeek Harness Web: Alt+1-9 positional switching, independent pinned slots, keyboard navigation over the real session list, keyboard-only model switching (ring-guided menu), focus-back, Esc-to-chat and alternate-busy-behavior send chords, archive confirmation â€” every binding rebindable from the panel.",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
@@ -61,13 +61,14 @@
         "0.1.5-rc.2",
         "0.2.0-rc.2",
         "0.2.1-rc.2",
-        "0.2.2-rc.1"
+        "0.2.2-rc.1",
+        "0.2.2-rc.5"
       ]
     },
     "capability": {
       "id": "session-hotkeys",
       "kind": "ui",
-      "invocation": "expand the sidebar and hold the configured positional-switch modifiers to show badges for positions 1–9; press a matching number to switch",
+      "invocation": "expand the sidebar and hold the configured positional-switch modifiers to show badges for positions 1â€“9; press a matching number to switch",
       "expected": "the first nine displayed sessions show position badges while the exact switch modifiers are held, and the badges hide on release"
     },
     "evidence": {

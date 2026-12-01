@@ -3,6 +3,19 @@
 All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.9.7] - 2026-11-24
+
+### Fixed
+- **Alt+Shift+R rename was dead on the DSH 0.2.2 desktop shell.** The flow asked
+  for the new title with `window.prompt()`, which Electron's renderer does not
+  implement ("prompt() is and will not be supported"). The throw was caught and
+  treated as a cancel, so the hotkey silently did nothing while every other
+  binding (all in-page DOM) kept working. Rename now opens an in-page dialog —
+  same confirm-card styling, current title pre-filled and selected, Enter
+  confirms, Esc or clicking outside cancels — and all hotkeys stay suspended
+  while the dialog is open. The `sessions.binding(id).session.rename` API call
+  itself is unchanged (verified present in 0.2.2-rc.5).
+
 ## [1.9.6] - 2026-11-11
 
 ### Added
